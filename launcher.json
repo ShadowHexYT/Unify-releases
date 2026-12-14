@@ -3,12 +3,12 @@
   "id": "unify",
   "name": "Unify",
   "type": "app",
-  "description": "Puts your Battle.net, Epic, GOG, Ubisoft, EA and Xbox games in your Steam library, one collection per launcher. Needs Millennium in Steam.",
   "author": "Hunter",
+  "description": "Puts your Battle.net, Epic, GOG, Ubisoft, EA and Xbox games in your Steam library, one collection per launcher. Play starts each game through its own launcher so you stay signed in, and games you own but haven't installed are one click away. Needs Millennium in Steam.",
+  "category": "Apps",
   "asset": "_x64-setup.exe",
-  "installArgs": [
-    "/S"
-  ],
+  "installArgs": ["/S"],
   "detectName": "Unify",
-  "category": "Apps"
+  "tags": ["Steam", "Launchers"],
+  "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/unify.png"
 }
