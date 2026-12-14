@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "unify",
+  "name": "Unify",
+  "type": "app",
+  "description": "Puts your Battle.net, Epic, GOG, Ubisoft, EA and Xbox games in your Steam library, one collection per launcher. Needs Millennium in Steam.",
+  "author": "Hunter",
+  "asset": "_x64-setup.exe",
+  "installArgs": [
+    "/S"
+  ],
+  "detectName": "Unify",
+  "category": "Apps"
+}
